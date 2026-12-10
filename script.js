@@ -200,3 +200,14 @@ if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").catch(() => {});
   });
 }
+// ===================== Welcome guide =====================
+const guide = document.getElementById("guide");
+try {
+  if (localStorage.getItem("budgetGuideSeen")) guide.open = false;
+} catch (e) {}
+
+document.getElementById("hideGuide").onclick = () => {
+  guide.open = false;
+  try { localStorage.setItem("budgetGuideSeen", "yes"); } catch (e) {}
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
