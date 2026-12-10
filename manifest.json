@@ -1,0 +1,13 @@
+{
+  "name": "Budget Balance",
+  "short_name": "Budget",
+  "description": "Plan your spending against your balance and stay on track.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
