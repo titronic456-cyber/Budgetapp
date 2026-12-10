@@ -1,4 +1,4 @@
-const CACHE = "budget-app-v1";
+const CACHE = "budget-app-v2";
 const FILES = ["./", "./index.html", "./style.css", "./script.js", "./manifest.json", "./icon.svg"];
 
 self.addEventListener("install", event => {
